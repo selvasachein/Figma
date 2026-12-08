@@ -1,5 +1,5 @@
 # Ex08 Event Registration Web Application
-## Date:
+## Date:8-12-2026
 
 ## AIM:
 To design, develop and deploy a web application for event registration using Figma UI tool.
@@ -34,9 +34,22 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
-
-
+```
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="iphone-duo-closed" ><img class="admission-open" src="img/admission-open-2027-28-1.png" /></div>
+</body>
+</html>
+```
 ## OUTPUT:
+<img width="1177" height="401" alt="Screenshot 2026-12-08 105730" src="https://github.com/user-attachments/assets/59597bd5-c3da-4c8d-b6b5-3aff716c2666" />
+
 
 
 ## RESULT:
