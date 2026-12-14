@@ -35,8 +35,40 @@ Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
 
+    <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="image" ><img class="download" src="img/download-6-1.png" /></div>
+</body>
+</html>
+
+
+style.css
+
+.image {
+  width: 639px;
+  height: 483px;
+}
+
+.image .download {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 639px;
+  height: 483px;
+  aspect-ratio: 1.32;
+  object-fit: cover;
+}
+
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot (114)" src="https://github.com/user-attachments/assets/44c3b7f3-72e8-4c1e-bfea-d6717a0989d7" />
 
 
 ## RESULT:
